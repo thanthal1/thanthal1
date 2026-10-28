@@ -9,7 +9,7 @@
               -@@@@@         @@@@@-                 ---------------
              @@@@@@@         @@@@@@@                 name Matthew McCabe
              @@@@               @@@@                 age 18
-             @@@@               @@@@                 location Bonners Ferry, ID
+             @@@@               @@@@                 location Boise, ID
              @@@@               @@@@                 
             .@@@@               @@@@                 
            -@@@@%               %@@@@-               
