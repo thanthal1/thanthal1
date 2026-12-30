@@ -11,7 +11,7 @@
              @@@@               @@@@                 age 18
              @@@@               @@@@                 location Boise, ID
              
-             @@@@               @@@@                 Manifest OS: https://github.com/thanthal1/thanthal1/blob/main/README.md
+             @@@@               @@@@                 Manifest OS: manifestengine.org
             .@@@@               @@@@                 
            -@@@@%               %@@@@-               
           @@@@#.                 .#@@@@              
