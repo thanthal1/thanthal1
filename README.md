@@ -11,7 +11,7 @@
              @@@@               @@@@                 age 18
              @@@@               @@@@                 location Boise, ID
              
-             @@@@               @@@@                 Manifest OS: [Website]([url](https://manifestengine.org))
+             @@@@               @@@@                 Manifest OS: [[Website]([url](https://manifestengine.org))](https://manifestengine.org/)
             .@@@@               @@@@                 
            -@@@@%               %@@@@-               
           @@@@#.                 .#@@@@              
